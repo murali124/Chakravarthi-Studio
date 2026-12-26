@@ -1,0 +1,33 @@
+{
+  "phase": "0",
+  "status": "completed",
+  "approvedOn": "2026-12-26",
+  "policies": {
+    "domainPolicy": {
+      "canonicalValue": "https://yourstudio.in/",
+      "mustMatchFields": [
+        "canonical",
+        "og:url",
+        "sitemapUrl",
+        "firebaseEmailLinkRedirect"
+      ]
+    },
+    "languagePolicy": {
+      "defaultLanguage": "ta",
+      "englishToggleEnabled": true,
+      "bilingualCoverageRequired": true
+    },
+    "imagePolicy": {
+      "format": "webp",
+      "heroLoading": "eager",
+      "belowFoldLoading": "lazy",
+      "explicitWidthHeightRequired": true
+    },
+    "contentIntegrityPolicy": {
+      "preserveTamilBulletsExact": true,
+      "sectionOrder": ["01", "02", "03", "04"],
+      "removeOrParaphraseTamilBullets": false
+    }
+  },
+  "singleSourceConfig": "./site-config.js"
+}

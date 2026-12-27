@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>சக்கரவர்த்தி ஸ்டுடியோ | Tamil Nadu e-Sevai Services</title>
+  <meta name="description" content="Tamil Nadu e-Sevai services with government-portal compliant application support and checklist guidance.">
+  <meta name="robots" content="index,follow">
+  <link id="canonical-url" rel="canonical" href="https://yourstudio.in/esevai.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Tamil Nadu e-Sevai Services">
+  <meta property="og:description" content="Dedicated e-Sevai service wing for Tamil Nadu government-related online service assistance.">
+  <meta id="og-url" property="og:url" content="https://yourstudio.in/esevai.html">
+  <meta property="og:image" content="https://yourstudio.in/assets/og-cover.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Tamil Nadu e-Sevai Services">
+  <meta name="twitter:description" content="Dedicated landing page for Tamil Nadu e-Sevai services.">
+  <meta name="twitter:image" content="https://yourstudio.in/assets/og-cover.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json" id="structured-data">{}</script>
+
+  <script type="module">
+    import { SITE_CONFIG } from "./site-config.js";
+
+    const fullSiteUrl = SITE_CONFIG.siteUrl.endsWith("/")
+      ? SITE_CONFIG.siteUrl
+      : `${SITE_CONFIG.siteUrl}/`;
+
+    const pageUrl = new URL("esevai.html", fullSiteUrl).href;
+
+    const canonical = document.getElementById("canonical-url");
+    const ogUrl = document.getElementById("og-url");
+
+    if (canonical) {
+      canonical.href = pageUrl;
+    }
+
+    if (ogUrl) {
+      ogUrl.content = pageUrl;
+    }
+
+    document.querySelectorAll("[data-bind='site-url']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = fullSiteUrl;
+      }
+    });
+
+    document.querySelectorAll("[data-bind='phone-link']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = `tel:${SITE_CONFIG.phoneE164}`;
+      }
+    });
+
+    document.querySelectorAll("[data-bind='phone-display']").forEach((el) => {
+      el.textContent = SITE_CONFIG.phoneDisplay;
+    });
+
+    document.querySelectorAll("[data-bind='whatsapp-link']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}`;
+      }
+    });
+
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      name: `${SITE_CONFIG.brandName} - Tamil Nadu e-Sevai Services`,
+      url: pageUrl,
+      telephone: SITE_CONFIG.phoneE164,
+      areaServed: "Tamil Nadu",
+      serviceType: [
+        "Tamil Nadu e-Sevai Assistance",
+        "Government Application Workflow Support",
+        "Document Checklist Support"
+      ]
+    };
+
+    const schemaTag = document.getElementById("structured-data");
+    if (schemaTag) {
+      schemaTag.textContent = JSON.stringify(schema);
+    }
+  </script>
+</head>
+<body>
+  <a id="skip-link" class="skip-link" href="#main-content">Skip to content</a>
+
+  <header id="top" class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./" data-bind="site-url" aria-label="Chakravarthi Studio Home">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <span class="brand-text">சக்கரவர்த்தி ஸ்டுடியோ</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a id="nav-link-04" href="#services-04">இ-சேவை மையம்</a>
+        <a id="nav-link-03" href="./studio.html">ஸ்டுடியோ/பிரிண்ட்/ஜெராக்ஸ்</a>
+        <a id="nav-link-portfolio" href="./gallery.html">Gallery</a>
+        <a id="nav-link-contact" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn is-active" data-lang="ta">தமிழ்</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>தமிழ்நாடு இ-சேவை சேவைகள்</h1>
+          <p>அரசு போர்டல்கள் வழியாக விண்ணப்பங்கள், ஆவண பட்டியல் உதவி, மற்றும் சரியான ஆன்லைன் செயல்முறை வழிகாட்டுதலுக்கான தனித்த சேவை பிரிவு.</p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">வாட்ஸ்அப் ஆவண பட்டியல்</a>
+            <a class="btn btn-outline" data-bind="phone-link" href="tel:+919999999999">ஆவண பட்டியலுக்கு அழைக்கவும்</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <div class="hero-icon-panel" role="img" aria-label="Tamil Nadu e-Sevai service wing">
+            <span class="hero-icon" aria-hidden="true">eS</span>
+            <p class="hero-icon-title">e-Sevai Wing</p>
+            <p class="hero-icon-subtitle">Government Portal Assistance</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services-04" class="service-section service-esevai">
+      <div class="container">
+        <h2 id="services-04-title">04 | தமிழ்நாடு இ-சேவை மையம் (Tamil Nadu e-Sevai Services)</h2>
+        <ul>
+          <li><strong>ஓய்வூதியம் &amp; அரசு நலத்திட்டங்கள்:</strong> முதியோர் ஓய்வூதியம், விதவை ஓய்வூதியம், கலைஞர் மகளிர் உரிமைத் தொகை, திருமண உதவித்திட்டம்</li>
+          <li><strong>பான் கார்டு சேவைகள்:</strong> புதிய பான், மைனர் பான், திருத்தம், நிறுவனங்கள் மற்றும் டிரஸ்ட் பான் கார்டு</li>
+          <li><strong>வாக்காளர் அடையாள அட்டை:</strong> புதிய அட்டை, பெயர்/முகவரி/பிறந்த தேதி/புகைப்படம்/தொகுதி மாற்றம், மொபைல் எண் இணைப்பு</li>
+          <li><strong>ஸ்மார்ட் குடும்ப அட்டை (ரேஷன்):</strong> புதிய விண்ணப்பம், தொலைந்த அட்டை சேவை, உறுப்பினர் சேர்த்தல்/நீக்குதல், முகவரி/குடும்பத் தலைவர் மாற்றம்</li>
+          <li><strong>அடையாள அட்டை &amp; இதர சேவைகள்:</strong> ஆதார் PVC கார்டு பிரிண்ட், ஆதார் புதுப்பித்தல் தொடர்பான சேவை, பாஸ்போர்ட் அப்பாயிண்ட்மென்ட், ஓட்டுநர் உரிமம் ஆன்லைன் சேவைகள்</li>
+          <li><strong>ஜெராக்ஸ் &amp; ஆன்லைன் சேவைகள்:</strong> கருப்பு வெள்ளை/கலர் ஜெராக்ஸ், ஸ்கேனிங், லேமினேஷன், ஆன்லைன் விண்ணப்பங்கள், மின் கட்டணம், மொபைல் &amp; DTH ரீசார்ஜ்</li>
+        </ul>
+
+        <p id="section4-disclaimer" class="disclaimer" role="note" aria-label="e-Sevai legal disclaimer">
+          குறிப்பு: அரசு விண்ணப்பங்கள் அனைத்தும் அங்கீகரிக்கப்பட்ட தமிழ்நாடு இ-சேவை போர்டல்கள் மூலம் மட்டுமே செயலாக்கப்படுகின்றன.
+        </p>
+
+        <div class="quick-actions" aria-label="Document checklist quick actions">
+          <a id="quick-whatsapp-btn" class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">WhatsApp Checklist</a>
+          <a id="quick-call-btn" class="btn btn-outline" data-bind="phone-link" href="tel:+919999999999">Call for Checklist</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 id="contact-title">தொடர்பு</h2>
+        <p id="contact-subtitle">ஆவண பட்டியல் விசாரணை மற்றும் இ-சேவை விவரங்களுக்கு கால் அல்லது வாட்ஸ்அப் மூலம் தொடர்பு கொள்ளலாம்.</p>
+        <div class="contact-actions">
+          <a id="contact-call-btn" class="btn btn-primary" data-bind="phone-link" href="tel:+919999999999">
+            <span id="contact-call-prefix">அழைக்கவும்</span> <span data-bind="phone-display">+91 99999 99999</span>
+          </a>
+          <a id="contact-whatsapp-btn" class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">வாட்ஸ்அப் மூலம் செய்தி அனுப்புங்கள்</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year"></span> Chakravarthi Studio. All rights reserved.</p>
+      <a data-bind="site-url" href="https://yourstudio.in/">yourstudio.in</a>
+    </div>
+  </footer>
+
+  <a
+    id="floating-whatsapp"
+    class="floating-whatsapp"
+    data-bind="whatsapp-link"
+    href="https://wa.me/919999999999"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Open WhatsApp inquiry"
+  >
+    WhatsApp
+  </a>
+
+  <script>
+    const yearNode = document.getElementById("year");
+    if (yearNode) {
+      yearNode.textContent = new Date().getFullYear();
+    }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

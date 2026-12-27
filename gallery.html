@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>சக்கரவர்த்தி ஸ்டுடியோ | Portfolio Gallery</title>
+  <meta name="description" content="Chakravarthi Studio gallery for weddings, family events, temple festivals, and studio frames.">
+  <meta name="robots" content="index,follow">
+  <link id="canonical-url" rel="canonical" href="https://yourstudio.in/gallery.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Portfolio Gallery">
+  <meta property="og:description" content="திருமணம், குடும்ப நிகழ்ச்சிகள், கோவில் திருவிழாக்கள் மற்றும் ஸ்டுடியோ பிரேம்கள் கேலரி.">
+  <meta id="og-url" property="og:url" content="https://yourstudio.in/gallery.html">
+  <meta property="og:image" content="https://yourstudio.in/assets/og-cover.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Portfolio Gallery">
+  <meta name="twitter:description" content="Gallery page for Chakravarthi Studio services.">
+  <meta name="twitter:image" content="https://yourstudio.in/assets/og-cover.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json" id="structured-data">{}</script>
+
+  <script type="module">
+    import { SITE_CONFIG } from "./site-config.js";
+
+    const fullSiteUrl = SITE_CONFIG.siteUrl.endsWith("/")
+      ? SITE_CONFIG.siteUrl
+      : `${SITE_CONFIG.siteUrl}/`;
+
+    const pageUrl = new URL("gallery.html", fullSiteUrl).href;
+
+    const canonical = document.getElementById("canonical-url");
+    const ogUrl = document.getElementById("og-url");
+
+    if (canonical) {
+      canonical.href = pageUrl;
+    }
+
+    if (ogUrl) {
+      ogUrl.content = pageUrl;
+    }
+
+    document.querySelectorAll("[data-bind='site-url']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = fullSiteUrl;
+      }
+    });
+
+    document.querySelectorAll("[data-bind='phone-link']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = `tel:${SITE_CONFIG.phoneE164}`;
+      }
+    });
+
+    document.querySelectorAll("[data-bind='phone-display']").forEach((el) => {
+      el.textContent = SITE_CONFIG.phoneDisplay;
+    });
+
+    document.querySelectorAll("[data-bind='whatsapp-link']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}`;
+      }
+    });
+
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: `${SITE_CONFIG.brandName} Portfolio Gallery`,
+      url: pageUrl,
+      isPartOf: fullSiteUrl,
+      about: [
+        "Wedding Photography",
+        "Family Event Coverage",
+        "Temple Festival Shoots",
+        "Studio and Frame Services"
+      ]
+    };
+
+    const schemaTag = document.getElementById("structured-data");
+    if (schemaTag) {
+      schemaTag.textContent = JSON.stringify(schema);
+    }
+  </script>
+</head>
+<body>
+  <a id="skip-link" class="skip-link" href="#main-content">Skip to content</a>
+
+  <header id="top" class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./" data-bind="site-url" aria-label="Chakravarthi Studio Home">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <span class="brand-text">சக்கரவர்த்தி ஸ்டுடியோ</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a id="nav-link-portfolio" href="#portfolio">Gallery</a>
+        <a id="nav-link-03" href="./studio.html#services-03">ஸ்டுடியோ/பிரிண்ட்/ஜெராக்ஸ்</a>
+        <a id="nav-link-04" href="./esevai.html#services-04">இ-சேவை மையம்</a>
+        <a id="nav-link-contact" href="./studio.html#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn is-active" data-lang="ta">தமிழ்</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+        <button type="button" id="open-client-login" class="btn btn-outline" aria-haspopup="dialog" aria-controls="client-login-modal">
+          Client Login
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="portfolio" class="portfolio-section">
+      <div class="container">
+        <h1 id="portfolio-title">Portfolio Gallery</h1>
+        <p id="portfolio-subtitle">Weddings, family events, temple festivals, and studio frames.</p>
+
+        <div class="portfolio-filters" role="toolbar" aria-label="Portfolio filters">
+          <button id="filter-all" type="button" class="filter-btn is-active" data-filter="all" aria-label="Show all gallery items">All</button>
+          <button id="filter-weddings" type="button" class="filter-btn" data-filter="weddings" aria-label="Show wedding gallery items">Weddings</button>
+          <button id="filter-family" type="button" class="filter-btn" data-filter="family-events" aria-label="Show family event gallery items">Family Events</button>
+          <button id="filter-temple" type="button" class="filter-btn" data-filter="temple-festivals" aria-label="Show temple festival gallery items">Temple Festivals</button>
+          <button id="filter-studio" type="button" class="filter-btn" data-filter="studio-frames" aria-label="Show studio and frame gallery items">Studio/Frames</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <article class="gallery-item" data-category="weddings">
+            <button type="button" class="gallery-card" aria-label="Open wedding gallery image">
+              <img src="./assets/gallery-wedding.webp" alt="திருமண மேடையில் மணமக்கள்" width="640" height="427" loading="eager" decoding="async">
+              <span id="gallery-label-wedding">Wedding Highlights</span>
+            </button>
+          </article>
+          <article class="gallery-item" data-category="family-events">
+            <button type="button" class="gallery-card" aria-label="Open family event gallery image">
+              <img src="./assets/gallery-family.webp" alt="குடும்ப விழாவில் குடும்பத்தினர் குழுப் படம்" width="640" height="427" loading="lazy" decoding="async">
+              <span id="gallery-label-family">Family Events</span>
+            </button>
+          </article>
+          <article class="gallery-item" data-category="temple-festivals">
+            <button type="button" class="gallery-card" aria-label="Open temple festival gallery image">
+              <img src="./assets/gallery-temple.webp" alt="கோவில் தேர் திருவிழாவில் பக்தர்கள்" width="640" height="427" loading="lazy" decoding="async">
+              <span id="gallery-label-temple">Temple Festivals</span>
+            </button>
+          </article>
+          <article class="gallery-item" data-category="studio-frames">
+            <button type="button" class="gallery-card" aria-label="Open studio and frame gallery image">
+              <img src="./assets/gallery-studio.webp" alt="ஸ்டுடியோவில் குடும்ப பிரேம் டிஸ்ப்ளே" width="640" height="427" loading="lazy" decoding="async">
+              <span id="gallery-label-studio">Studio and Frames</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year"></span> Chakravarthi Studio. All rights reserved.</p>
+      <a data-bind="site-url" href="https://yourstudio.in/">yourstudio.in</a>
+    </div>
+  </footer>
+
+  <a
+    id="floating-whatsapp"
+    class="floating-whatsapp"
+    data-bind="whatsapp-link"
+    href="https://wa.me/919999999999"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Open WhatsApp inquiry"
+  >
+    WhatsApp
+  </a>
+
+  <div id="lightbox" class="lightbox" hidden aria-hidden="true">
+    <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Close image preview">Close</button>
+    <img id="lightbox-image" src="" alt="Gallery preview" width="1280" height="853">
+  </div>
+
+  <div id="client-login-modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="client-login-title">
+      <button type="button" class="modal-close" aria-label="Close client login" data-close-modal="true">Close</button>
+      <h2 id="client-login-title">Client Login</h2>
+      <p id="client-login-subtitle">Use Email Magic Link or Phone OTP.</p>
+
+      <form id="email-link-form" novalidate>
+        <h3 id="email-link-title">Email Magic Link</h3>
+        <label id="email-label" for="client-email">Email</label>
+        <input id="client-email" name="email" type="email" autocomplete="email" required>
+        <button id="send-link-btn" type="submit" class="btn btn-primary">Send Login Link</button>
+      </form>
+
+      <form id="phone-otp-form" novalidate>
+        <h3 id="phone-otp-title">Phone OTP</h3>
+        <label id="phone-label" for="client-phone">Phone Number</label>
+        <input id="client-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91XXXXXXXXXX" required>
+
+        <div id="recaptcha-container" aria-label="reCAPTCHA"></div>
+
+        <button type="button" id="send-otp-btn" class="btn btn-secondary">Send OTP</button>
+
+        <label id="otp-label" for="otp-code">OTP Code</label>
+        <input id="otp-code" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6">
+        <button type="button" id="verify-otp-btn" class="btn btn-primary">Verify OTP</button>
+      </form>
+
+      <p id="auth-status" role="status" aria-live="polite"></p>
+      <p id="auth-note" class="auth-note">
+        Developer Note: Add your domain in Firebase Authentication - Authorized Domains and paste your firebaseConfig in firebase-auth.js.
+      </p>
+    </section>
+  </div>
+
+  <script>
+    const yearNode = document.getElementById("year");
+    if (yearNode) {
+      yearNode.textContent = new Date().getFullYear();
+    }
+  </script>
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./firebase-auth.js"></script>
+</body>
+</html>

@@ -3,336 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>சக்கரவர்த்தி ஸ்டுடியோ | திருமண புகைப்படம் | Tamil Nadu e-Sevai Maiyam</title>
-  <meta name="description" content="Tamil Nadu wedding photography, family event coverage, temple festival shoots, studio framing, and e-Sevai support in one trusted local studio.">
+  <title>சக்கரவர்த்தி ஸ்டுடியோ | Service Selection</title>
+  <meta name="description" content="Choose your service wing: Studio, Print & Xerox Services or Tamil Nadu e-Sevai Services.">
   <meta name="robots" content="index,follow">
-  <link id="canonical-url" rel="canonical" href="https://yourstudio.in/">
+  <link rel="canonical" href="https://yourstudio.in/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Wedding Photography + e-Sevai Maiyam">
-  <meta property="og:description" content="திருமண புகைப்படம், குடும்ப நிகழ்ச்சிகள், கோவில் திருவிழாக்கள், ஸ்டுடியோ சேவைகள் மற்றும் தமிழ்நாடு இ-சேவை சேவைகள்.">
-  <meta id="og-url" property="og:url" content="https://yourstudio.in/">
+  <meta property="og:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Select Service Wing">
+  <meta property="og:description" content="Select Studio, Print & Xerox Services or Tamil Nadu e-Sevai Services.">
+  <meta property="og:url" content="https://yourstudio.in/">
   <meta property="og:image" content="https://yourstudio.in/assets/og-cover.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Wedding Photography + e-Sevai Maiyam">
-  <meta name="twitter:description" content="Bilingual Tamil-first studio website for photography and e-Sevai services.">
+  <meta name="twitter:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Select Service Wing">
+  <meta name="twitter:description" content="Choose the right service wing and continue to the dedicated landing page.">
   <meta name="twitter:image" content="https://yourstudio.in/assets/og-cover.webp">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
-
-  <script type="application/ld+json" id="structured-data">{}</script>
-
-  <script type="module">
-    import { SITE_CONFIG } from "./site-config.js";
-
-    const fullSiteUrl = SITE_CONFIG.siteUrl.endsWith("/")
-      ? SITE_CONFIG.siteUrl
-      : `${SITE_CONFIG.siteUrl}/`;
-
-    const canonical = document.getElementById("canonical-url");
-    const ogUrl = document.getElementById("og-url");
-
-    if (canonical) {
-      canonical.href = fullSiteUrl;
-    }
-
-    if (ogUrl) {
-      ogUrl.content = fullSiteUrl;
-    }
-
-    document.querySelectorAll("[data-bind='site-url']").forEach((el) => {
-      if (el.tagName === "A") {
-        el.href = fullSiteUrl;
-      }
-    });
-
-    document.querySelectorAll("[data-bind='phone-link']").forEach((el) => {
-      if (el.tagName === "A") {
-        el.href = `tel:${SITE_CONFIG.phoneE164}`;
-      }
-    });
-
-    document.querySelectorAll("[data-bind='phone-display']").forEach((el) => {
-      el.textContent = SITE_CONFIG.phoneDisplay;
-    });
-
-    document.querySelectorAll("[data-bind='whatsapp-link']").forEach((el) => {
-      if (el.tagName === "A") {
-        el.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}`;
-      }
-    });
-
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      name: SITE_CONFIG.brandName,
-      url: fullSiteUrl,
-      telephone: SITE_CONFIG.phoneE164,
-      areaServed: "Tamil Nadu",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: SITE_CONFIG.city,
-        addressRegion: "Tamil Nadu",
-        addressCountry: "IN"
-      },
-      serviceType: [
-        "Wedding Photography",
-        "Family Event Photography",
-        "Temple Festival Photography",
-        "Studio and Frame Services",
-        "Tamil Nadu e-Sevai Assistance"
-      ]
-    };
-
-    const schemaTag = document.getElementById("structured-data");
-    if (schemaTag) {
-      schemaTag.textContent = JSON.stringify(schema);
-    }
-  </script>
 </head>
-<body>
-  <a id="skip-link" class="skip-link" href="#main-content">Skip to content</a>
-
-  <header id="top" class="site-header">
-    <div class="container header-row">
-      <a class="brand" href="#top" data-bind="site-url" aria-label="Chakravarthi Studio Home">
-        <span class="brand-mark" aria-hidden="true">CS</span>
-        <span class="brand-text">சக்கரவர்த்தி ஸ்டுடியோ</span>
+<body class="selector-page">
+  <main class="selector-shell" id="main-content">
+    <section class="selector-grid" aria-label="Service wing selection">
+      <a class="selector-card selector-card-studio" href="./studio.html" aria-label="Go to Studio, Print and Xerox Services page">
+        <h1>Studio, Print &amp; Xerox Services</h1>
+        <p>Photography, events, studio prints, framing, and document print/xerox support.</p>
+        <div class="selector-card-action" aria-hidden="true">
+          <span class="selector-card-cta">Click to Explore</span>
+          <span class="selector-card-arrow">→</span>
+        </div>
       </a>
 
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a id="nav-link-01" href="#services-01">திருமணம்</a>
-        <a id="nav-link-02" href="#services-02">குடும்ப நிகழ்ச்சிகள்</a>
-        <a id="nav-link-03" href="#services-03">ஸ்டுடியோ சேவைகள்</a>
-        <a id="nav-link-04" href="#services-04">இ-சேவை மையம்</a>
-        <a id="nav-link-contact" href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-toggle" role="group" aria-label="Language toggle">
-          <button type="button" class="lang-btn is-active" data-lang="ta">தமிழ்</button>
-          <button type="button" class="lang-btn" data-lang="en">English</button>
+      <a class="selector-card selector-card-esevai" href="./esevai.html" aria-label="Go to Tamil Nadu e-Sevai Services page">
+        <h1>Tamil Nadu e-Sevai Services</h1>
+        <p>Government application support, document workflow guidance, and e-Sevai service assistance.</p>
+        <div class="selector-card-action" aria-hidden="true">
+          <span class="selector-card-cta">Click to Explore</span>
+          <span class="selector-card-arrow">→</span>
         </div>
-        <button type="button" id="open-client-login" class="btn btn-outline" aria-haspopup="dialog" aria-controls="client-login-modal">
-          Client Login
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <section id="hero" class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1 id="hero-title">திருமண அழகிய தருணங்கள் முதல் தமிழ்நாடு இ-சேவை வரை ஒரே நம்பகமான மையம்</h1>
-          <p id="hero-subtitle">Wedding stories, family celebrations, temple traditions, studio prints, and reliable e-Sevai assistance.</p>
-          <div class="hero-cta-row">
-            <a id="cta-book" class="btn btn-primary" href="#contact">Book a Shoot</a>
-            <a id="cta-whatsapp" class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp inquiry">
-              WhatsApp Inquiry
-            </a>
-          </div>
-        </div>
-        <figure class="hero-media">
-          <img
-            src="./assets/hero-wedding.webp"
-            alt="தமிழ் திருமண விழாவில் மணமக்கள் அழகிய தருணம்"
-            width="1280"
-            height="853"
-            loading="eager"
-            decoding="async"
-          >
-        </figure>
-      </div>
-    </section>
-
-    <section id="portfolio" class="portfolio-section">
-      <div class="container">
-        <h2 id="portfolio-title">Portfolio Gallery</h2>
-        <p id="portfolio-subtitle">Weddings, family events, temple festivals, and studio frames.</p>
-
-        <div class="portfolio-filters" role="toolbar" aria-label="Portfolio filters">
-          <button id="filter-all" type="button" class="filter-btn is-active" data-filter="all" aria-label="Show all gallery items">All</button>
-          <button id="filter-weddings" type="button" class="filter-btn" data-filter="weddings" aria-label="Show wedding gallery items">Weddings</button>
-          <button id="filter-family" type="button" class="filter-btn" data-filter="family-events" aria-label="Show family event gallery items">Family Events</button>
-          <button id="filter-temple" type="button" class="filter-btn" data-filter="temple-festivals" aria-label="Show temple festival gallery items">Temple Festivals</button>
-          <button id="filter-studio" type="button" class="filter-btn" data-filter="studio-frames" aria-label="Show studio and frame gallery items">Studio/Frames</button>
-        </div>
-
-        <div class="gallery-grid" id="gallery-grid">
-          <article class="gallery-item" data-category="weddings">
-            <button type="button" class="gallery-card" aria-label="Open wedding gallery image">
-              <img src="./assets/gallery-wedding.webp" alt="திருமண மேடையில் மணமக்கள்" width="640" height="427" loading="lazy" decoding="async">
-              <span id="gallery-label-wedding">Wedding Highlights</span>
-            </button>
-          </article>
-          <article class="gallery-item" data-category="family-events">
-            <button type="button" class="gallery-card" aria-label="Open family event gallery image">
-              <img src="./assets/gallery-family.webp" alt="குடும்ப விழாவில் குடும்பத்தினர் குழுப் படம்" width="640" height="427" loading="lazy" decoding="async">
-              <span id="gallery-label-family">Family Events</span>
-            </button>
-          </article>
-          <article class="gallery-item" data-category="temple-festivals">
-            <button type="button" class="gallery-card" aria-label="Open temple festival gallery image">
-              <img src="./assets/gallery-temple.webp" alt="கோவில் தேர் திருவிழாவில் பக்தர்கள்" width="640" height="427" loading="lazy" decoding="async">
-              <span id="gallery-label-temple">Temple Festivals</span>
-            </button>
-          </article>
-          <article class="gallery-item" data-category="studio-frames">
-            <button type="button" class="gallery-card" aria-label="Open studio and frame gallery image">
-              <img src="./assets/gallery-studio.webp" alt="ஸ்டுடியோவில் குடும்ப பிரேம் டிஸ்ப்ளே" width="640" height="427" loading="lazy" decoding="async">
-              <span id="gallery-label-studio">Studio and Frames</span>
-            </button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="services-01" class="service-section">
-      <div class="container">
-        <h2 id="services-01-title">01 | திருமண புகைப்படம் &amp; வீடியோ (Wedding Photography &amp; Video)</h2>
-        <ul>
-          <li><strong>நவீன திருமண ஆல்பங்கள்:</strong> லேட்டஸ்ட் கரிஷ்மா சிந்தடிக் ஆல்பம், அழகிய மற்றும் நவீன வடிவமைப்புகள், உயர்தர ஆல்பம் பிரிண்டிங், விருப்பத்திற்கேற்ற ஆல்பம் டிசைன்</li>
-          <li><strong>கேண்டிட் போட்டோகிராபி:</strong> இயல்பான அழகிய தருணங்கள், உணர்வுகளைப் பிரதிபலிக்கும் புகைப்படங்கள், தனித்துவமான புகைப்படத் தொகுப்புகள்</li>
-          <li><strong>திருமணத்திற்கு முன் &amp; பின் ஷூட்:</strong> ப்ரீ-வெட்டிங், போஸ்ட்-வெட்டிங், வெளிப்புறப் படப்பிடிப்புகள், புதுமையான ஜோடி புகைப்படங்கள்</li>
-          <li><strong>4K சினிமாடிக் வீடியோ:</strong> உயர்தர திருமண வீடியோக்கள், சினிமா பாணி எடிட்டிங், டீசர்கள், இன்ஸ்டாகிராம் ரீல்ஸ்</li>
-          <li><strong>ட்ரோன் &amp; LED திரை சேவைகள்:</strong> ட்ரோன் புகைப்படம் &amp; வீடியோ, நேரடி ஒளிபரப்பு, பெரிய LED திரை வசதி</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="services-02" class="service-section">
-      <div class="container">
-        <h2 id="services-02-title">02 | குடும்ப சுப நிகழ்ச்சிகள் &amp; கோவில் திருவிழாக்கள்</h2>
-        <ul>
-          <li><strong>பாரம்பரிய புகைப்படம் &amp; வீடியோ:</strong> ட்ரெடிஷனல் போட்டோகிராபி, முழுமையான வீடியோ பதிவு, நிகழ்ச்சி முழுவதும் படப்பிடிப்பு</li>
-          <li><strong>குடும்ப சுப நிகழ்ச்சிகள்:</strong> திருமணம், நிச்சயதார்த்தம், சீமந்தம், காதுகுத்து விழா, பூப்புனித நீராட்டு விழா, புதுமனை புகுவிழா, பிறந்தநாள் விழா</li>
-          <li><strong>கோவில் &amp; ஆன்மீக விழாக்கள்:</strong> கும்பாபிஷேகம், மகா சிவராத்திரி, பங்குனி உத்திரம், சித்திரை திருவிழா, தேர் திருவிழா, அனைத்து ஆன்மீக நிகழ்ச்சிகள்</li>
-          <li><strong>தாய்மை &amp; குழந்தைகள் போட்டோஷூட்:</strong> மெட்டர்னிட்டி, புதிதாகப் பிறந்த குழந்தைகள், குழந்தைகளுக்கான சிறப்பு தீம் ஷூட்</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="services-03" class="service-section">
-      <div class="container">
-        <h2 id="services-03-title">03 | ஸ்டுடியோ &amp; உடனடி புகைப்பட சேவைகள்</h2>
-        <ul>
-          <li><strong>உடனடி பாஸ்போர்ட் போட்டோ:</strong> பாஸ்போர்ட் சைஸ், பான் கார்டு, ஓட்டுநர் உரிமம், பள்ளி &amp; கல்லூரி ID போட்டோ</li>
-          <li><strong>பழைய படத்திலிருந்து புதிய போட்டோ:</strong> பழைய படத்திலிருந்து பாஸ்போர்ட் சைஸ் போட்டோ, தெளிவான புதிய பிரிண்ட்</li>
-          <li><strong>உடனடி போட்டோ பிரேமிங்:</strong> அனைத்து வகை பிரேம்கள் (6x4 முதல் 24x36 இன்ச் வரை), சுவாமி பிரேம்கள், குடும்ப பிரேம்கள், லேமினேஷன்</li>
-          <li><strong>பழைய புகைப்படம் புதுப்பித்தல்:</strong> சேதமான படங்களைச் சீரமைத்தல், கருப்பு வெள்ளை → வண்ணப் புகைப்படம், தர மேம்பாடு</li>
-          <li><strong>போட்டோ மெர்ஜிங்:</strong> தனித்தனிப் படங்களை ஒன்றாக இணைத்தல், அழகிய குடும்ப குரூப் போட்டோ</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="services-04" class="service-section service-esevai">
-      <div class="container">
-        <h2 id="services-04-title">04 | தமிழ்நாடு இ-சேவை மையம் (Tamil Nadu e-Sevai Services)</h2>
-        <ul>
-          <li><strong>ஓய்வூதியம் &amp; அரசு நலத்திட்டங்கள்:</strong> முதியோர் ஓய்வூதியம், விதவை ஓய்வூதியம், கலைஞர் மகளிர் உரிமைத் தொகை, திருமண உதவித்திட்டம்</li>
-          <li><strong>பான் கார்டு சேவைகள்:</strong> புதிய பான், மைனர் பான், திருத்தம், நிறுவனங்கள் மற்றும் டிரஸ்ட் பான் கார்டு</li>
-          <li><strong>வாக்காளர் அடையாள அட்டை:</strong> புதிய அட்டை, பெயர்/முகவரி/பிறந்த தேதி/புகைப்படம்/தொகுதி மாற்றம், மொபைல் எண் இணைப்பு</li>
-          <li><strong>ஸ்மார்ட் குடும்ப அட்டை (ரேஷன்):</strong> புதிய விண்ணப்பம், தொலைந்த அட்டை சேவை, உறுப்பினர் சேர்த்தல்/நீக்குதல், முகவரி/குடும்பத் தலைவர் மாற்றம்</li>
-          <li><strong>அடையாள அட்டை &amp; இதர சேவைகள்:</strong> ஆதார் PVC கார்டு பிரிண்ட், ஆதார் புதுப்பித்தல் தொடர்பான சேவை, பாஸ்போர்ட் அப்பாயிண்ட்மென்ட், ஓட்டுநர் உரிமம் ஆன்லைன் சேவைகள்</li>
-          <li><strong>ஜெராக்ஸ் &amp; ஆன்லைன் சேவைகள்:</strong> கருப்பு வெள்ளை/கலர் ஜெராக்ஸ், ஸ்கேனிங், லேமினேஷன், ஆன்லைன் விண்ணப்பங்கள், மின் கட்டணம், மொபைல் &amp; DTH ரீசார்ஜ்</li>
-        </ul>
-
-        <p id="section4-disclaimer" class="disclaimer" role="note" aria-label="e-Sevai legal disclaimer">
-          குறிப்பு: அரசு விண்ணப்பங்கள் அனைத்தும் அங்கீகரிக்கப்பட்ட தமிழ்நாடு இ-சேவை போர்டல்கள் மூலம் மட்டுமே செயலாக்கப்படுகின்றன.
-        </p>
-
-        <div class="quick-actions" aria-label="Document checklist quick actions">
-          <a id="quick-whatsapp-btn" class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">WhatsApp Checklist</a>
-          <a id="quick-call-btn" class="btn btn-outline" data-bind="phone-link" href="tel:+919999999999">Call for Checklist</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-      <div class="container">
-        <h2 id="contact-title">Contact</h2>
-        <p id="contact-subtitle">Bookings, document checklist inquiries, and service details are available on call or WhatsApp.</p>
-        <div class="contact-actions">
-          <a id="contact-call-btn" class="btn btn-primary" data-bind="phone-link" href="tel:+919999999999">
-            <span id="contact-call-prefix">Call</span> <span data-bind="phone-display">+91 99999 99999</span>
-          </a>
-          <a id="contact-whatsapp-btn" class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
-        </div>
-      </div>
+      </a>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>&copy; <span id="year"></span> Chakravarthi Studio. All rights reserved.</p>
-      <a data-bind="site-url" href="https://yourstudio.in/">yourstudio.in</a>
-    </div>
-  </footer>
-
-  <a
-    id="floating-whatsapp"
-    class="floating-whatsapp"
-    data-bind="whatsapp-link"
-    href="https://wa.me/919999999999"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Open WhatsApp inquiry"
-  >
-    WhatsApp
-  </a>
-
-  <div id="lightbox" class="lightbox" hidden aria-hidden="true">
-    <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Close image preview">Close</button>
-    <img id="lightbox-image" src="" alt="Gallery preview" width="1280" height="853">
-  </div>
-
-  <div id="client-login-modal" class="modal" hidden>
-    <div class="modal-backdrop" data-close-modal="true"></div>
-    <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="client-login-title">
-      <button type="button" class="modal-close" aria-label="Close client login" data-close-modal="true">Close</button>
-      <h2 id="client-login-title">Client Login</h2>
-      <p id="client-login-subtitle">Use Email Magic Link or Phone OTP.</p>
-
-      <form id="email-link-form" novalidate>
-        <h3 id="email-link-title">Email Magic Link</h3>
-        <label id="email-label" for="client-email">Email</label>
-        <input id="client-email" name="email" type="email" autocomplete="email" required>
-        <button id="send-link-btn" type="submit" class="btn btn-primary">Send Login Link</button>
-      </form>
-
-      <form id="phone-otp-form" novalidate>
-        <h3 id="phone-otp-title">Phone OTP</h3>
-        <label id="phone-label" for="client-phone">Phone Number</label>
-        <input id="client-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91XXXXXXXXXX" required>
-
-        <div id="recaptcha-container" aria-label="reCAPTCHA"></div>
-
-        <button type="button" id="send-otp-btn" class="btn btn-secondary">Send OTP</button>
-
-        <label id="otp-label" for="otp-code">OTP Code</label>
-        <input id="otp-code" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6">
-        <button type="button" id="verify-otp-btn" class="btn btn-primary">Verify OTP</button>
-      </form>
-
-      <p id="auth-status" role="status" aria-live="polite"></p>
-      <p id="auth-note" class="auth-note">
-        Developer Note: Add your domain in Firebase Authentication - Authorized Domains and paste your firebaseConfig in firebase-auth.js.
-      </p>
-    </section>
-  </div>
-
-  <script>
-    const yearNode = document.getElementById("year");
-    if (yearNode) {
-      yearNode.textContent = new Date().getFullYear();
-    }
-  </script>
-  <script type="module" src="./app.js"></script>
-  <script type="module" src="./firebase-auth.js"></script>
 </body>
 </html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>சக்கரவர்த்தி ஸ்டுடியோ | Studio, Print & Xerox Services</title>
+  <meta name="description" content="Studio, Print & Xerox Services: wedding photography, family events, studio prints, framing and xerox support.">
+  <meta name="robots" content="index,follow">
+  <link id="canonical-url" rel="canonical" href="https://yourstudio.in/studio.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Studio, Print & Xerox Services">
+  <meta property="og:description" content="Photography, studio print, framing, and xerox services in one dedicated wing.">
+  <meta id="og-url" property="og:url" content="https://yourstudio.in/studio.html">
+  <meta property="og:image" content="https://yourstudio.in/assets/og-cover.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Studio, Print & Xerox Services">
+  <meta name="twitter:description" content="Dedicated landing page for photography, print, and xerox services.">
+  <meta name="twitter:image" content="https://yourstudio.in/assets/og-cover.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json" id="structured-data">{}</script>
+
+  <script type="module">
+    import { SITE_CONFIG } from "./site-config.js";
+
+    const fullSiteUrl = SITE_CONFIG.siteUrl.endsWith("/")
+      ? SITE_CONFIG.siteUrl
+      : `${SITE_CONFIG.siteUrl}/`;
+
+    const pageUrl = new URL("studio.html", fullSiteUrl).href;
+
+    const canonical = document.getElementById("canonical-url");
+    const ogUrl = document.getElementById("og-url");
+
+    if (canonical) {
+      canonical.href = pageUrl;
+    }
+
+    if (ogUrl) {
+      ogUrl.content = pageUrl;
+    }
+
+    document.querySelectorAll("[data-bind='site-url']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = fullSiteUrl;
+      }
+    });
+
+    document.querySelectorAll("[data-bind='phone-link']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = `tel:${SITE_CONFIG.phoneE164}`;
+      }
+    });
+
+    document.querySelectorAll("[data-bind='phone-display']").forEach((el) => {
+      el.textContent = SITE_CONFIG.phoneDisplay;
+    });
+
+    document.querySelectorAll("[data-bind='whatsapp-link']").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}`;
+      }
+    });
+
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      name: `${SITE_CONFIG.brandName} - Studio, Print & Xerox Services`,
+      url: pageUrl,
+      telephone: SITE_CONFIG.phoneE164,
+      areaServed: "Tamil Nadu",
+      serviceType: [
+        "Wedding Photography",
+        "Family Event Photography",
+        "Studio Print Services",
+        "Xerox Services"
+      ]
+    };
+
+    const schemaTag = document.getElementById("structured-data");
+    if (schemaTag) {
+      schemaTag.textContent = JSON.stringify(schema);
+    }
+  </script>
+</head>
+<body>
+  <a id="skip-link" class="skip-link" href="#main-content">Skip to content</a>
+
+  <header id="top" class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./" data-bind="site-url" aria-label="Chakravarthi Studio Home">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <span class="brand-text">சக்கரவர்த்தி ஸ்டுடியோ</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a id="nav-link-03" href="#services-03">ஸ்டுடியோ/பிரிண்ட்/ஜெராக்ஸ்</a>
+        <a id="nav-link-portfolio" href="./gallery.html">Gallery</a>
+        <a id="nav-link-04" href="./esevai.html">இ-சேவை மையம்</a>
+        <a id="nav-link-contact" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn is-active" data-lang="ta">தமிழ்</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section studio-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Studio, Print &amp; Xerox Services</h1>
+          <p>திருமண, குடும்ப நிகழ்ச்சி புகைப்படம் முதல் உடனடி போட்டோ, பிரிண்ட், பிரேமிங், ஜெராக்ஸ் வரை அனைத்தும் ஒரே ஸ்டுடியோ பிரிவில்.</p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#contact">படப்பிடிப்பு பதிவு</a>
+            <a class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">Print/Xerox Inquiry</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <div class="hero-icon-panel" role="img" aria-label="Studio print and xerox service wing">
+            <span class="hero-icon" aria-hidden="true">SPX</span>
+            <p class="hero-icon-title">Studio Wing</p>
+            <p class="hero-icon-subtitle">Photography . Print . Xerox</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="studio-feature-section">
+      <div class="container studio-feature-grid" aria-label="Studio service highlights">
+        <article class="studio-feature-card">
+          <h2>Photography</h2>
+          <p>Wedding, family events, temple and candid visual coverage.</p>
+        </article>
+        <article class="studio-feature-card">
+          <h2>Print & Framing</h2>
+          <p>Instant photo prints, album prints, frame customization and restoration support.</p>
+        </article>
+        <article class="studio-feature-card">
+          <h2>Xerox & Document Print</h2>
+          <p>Black & white / color xerox, scan, laminate and quick copy services.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services-01" class="service-section">
+      <div class="container">
+        <h2 id="services-01-title">01 | திருமண புகைப்படம் &amp; வீடியோ (Wedding Photography &amp; Video)</h2>
+        <ul>
+          <li><strong>நவீன திருமண ஆல்பங்கள்:</strong> லேட்டஸ்ட் கரிஷ்மா சிந்தடிக் ஆல்பம், அழகிய மற்றும் நவீன வடிவமைப்புகள், உயர்தர ஆல்பம் பிரிண்டிங், விருப்பத்திற்கேற்ற ஆல்பம் டிசைன்</li>
+          <li><strong>கேண்டிட் போட்டோகிராபி:</strong> இயல்பான அழகிய தருணங்கள், உணர்வுகளைப் பிரதிபலிக்கும் புகைப்படங்கள், தனித்துவமான புகைப்படத் தொகுப்புகள்</li>
+          <li><strong>திருமணத்திற்கு முன் &amp; பின் ஷூட்:</strong> ப்ரீ-வெட்டிங், போஸ்ட்-வெட்டிங், வெளிப்புறப் படப்பிடிப்புகள், புதுமையான ஜோடி புகைப்படங்கள்</li>
+          <li><strong>4K சினிமாடிக் வீடியோ:</strong> உயர்தர திருமண வீடியோக்கள், சினிமா பாணி எடிட்டிங், டீசர்கள், இன்ஸ்டாகிராம் ரீல்ஸ்</li>
+          <li><strong>ட்ரோன் &amp; LED திரை சேவைகள்:</strong> ட்ரோன் புகைப்படம் &amp; வீடியோ, நேரடி ஒளிபரப்பு, பெரிய LED திரை வசதி</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services-02" class="service-section">
+      <div class="container">
+        <h2 id="services-02-title">02 | குடும்ப சுப நிகழ்ச்சிகள் &amp; கோவில் திருவிழாக்கள்</h2>
+        <ul>
+          <li><strong>பாரம்பரிய புகைப்படம் &amp; வீடியோ:</strong> ட்ரெடிஷனல் போட்டோகிராபி, முழுமையான வீடியோ பதிவு, நிகழ்ச்சி முழுவதும் படப்பிடிப்பு</li>
+          <li><strong>குடும்ப சுப நிகழ்ச்சிகள்:</strong> திருமணம், நிச்சயதார்த்தம், சீமந்தம், காதுகுத்து விழா, பூப்புனித நீராட்டு விழா, புதுமனை புகுவிழா, பிறந்தநாள் விழா</li>
+          <li><strong>கோவில் &amp; ஆன்மீக விழாக்கள்:</strong> கும்பாபிஷேகம், மகா சிவராத்திரி, பங்குனி உத்திரம், சித்திரை திருவிழா, தேர் திருவிழா, அனைத்து ஆன்மீக நிகழ்ச்சிகள்</li>
+          <li><strong>தாய்மை &amp; குழந்தைகள் போட்டோஷூட்:</strong> மெட்டர்னிட்டி, புதிதாகப் பிறந்த குழந்தைகள், குழந்தைகளுக்கான சிறப்பு தீம் ஷூட்</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services-03" class="service-section">
+      <div class="container">
+        <h2 id="services-03-title">03 | ஸ்டுடியோ, பிரிண்ட் &amp; ஜெராக்ஸ் சேவைகள்</h2>
+        <ul>
+          <li><strong>உடனடி பாஸ்போர்ட் போட்டோ:</strong> பாஸ்போர்ட் சைஸ், பான் கார்டு, ஓட்டுநர் உரிமம், பள்ளி &amp; கல்லூரி ID போட்டோ</li>
+          <li><strong>பழைய படத்திலிருந்து புதிய போட்டோ:</strong> பழைய படத்திலிருந்து பாஸ்போர்ட் சைஸ் போட்டோ, தெளிவான புதிய பிரிண்ட்</li>
+          <li><strong>உடனடி போட்டோ பிரேமிங்:</strong> அனைத்து வகை பிரேம்கள் (6x4 முதல் 24x36 இன்ச் வரை), சுவாமி பிரேம்கள், குடும்ப பிரேம்கள், லேமினேஷன்</li>
+          <li><strong>பழைய புகைப்படம் புதுப்பித்தல்:</strong> சேதமான படங்களைச் சீரமைத்தல், கருப்பு வெள்ளை → வண்ணப் புகைப்படம், தர மேம்பாடு</li>
+          <li><strong>போட்டோ மெர்ஜிங்:</strong> தனித்தனிப் படங்களை ஒன்றாக இணைத்தல், அழகிய குடும்ப குரூப் போட்டோ</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 id="contact-title">தொடர்பு</h2>
+        <p id="contact-subtitle">புகைப்பட பதிவு, பிரிண்ட், ஜெராக்ஸ் மற்றும் சேவை விவரங்களுக்கு கால் அல்லது வாட்ஸ்அப் மூலம் தொடர்பு கொள்ளலாம்.</p>
+        <div class="contact-actions">
+          <a id="contact-call-btn" class="btn btn-primary" data-bind="phone-link" href="tel:+919999999999">
+            <span id="contact-call-prefix">அழைக்கவும்</span> <span data-bind="phone-display">+91 99999 99999</span>
+          </a>
+          <a id="contact-whatsapp-btn" class="btn btn-secondary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">வாட்ஸ்அப் மூலம் செய்தி அனுப்புங்கள்</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year"></span> Chakravarthi Studio. All rights reserved.</p>
+      <a data-bind="site-url" href="https://yourstudio.in/">yourstudio.in</a>
+    </div>
+  </footer>
+
+  <a
+    id="floating-whatsapp"
+    class="floating-whatsapp"
+    data-bind="whatsapp-link"
+    href="https://wa.me/919999999999"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Open WhatsApp inquiry"
+  >
+    WhatsApp
+  </a>
+
+  <script>
+    const yearNode = document.getElementById("year");
+    if (yearNode) {
+      yearNode.textContent = new Date().getFullYear();
+    }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

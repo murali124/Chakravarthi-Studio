@@ -5,16 +5,20 @@ const LANGUAGE_KEY = "cs:language";
 const COPY = {
 	ta: {
 		skipLink: "முக்கிய உள்ளடக்கத்திற்குச் செல்லவும்",
+		navPortfolio: "கேலரி",
 		nav01: "திருமணம்",
 		nav02: "குடும்ப நிகழ்ச்சிகள்",
-		nav03: "ஸ்டுடியோ சேவைகள்",
+		nav03: "ஸ்டுடியோ/பிரிண்ட்/ஜெராக்ஸ்",
 		nav04: "இ-சேவை மையம்",
 		navContact: "தொடர்பு",
 		clientLogin: "வாடிக்கையாளர் உள்நுழைவு",
 		menuOpen: "மெனு",
 		menuClose: "மூடு",
-		heroTitle: "திருமண அழகிய தருணங்கள் முதல் தமிழ்நாடு இ-சேவை வரை ஒரே நம்பகமான மையம்",
-		heroSubtitle: "திருமணம், குடும்ப விழாக்கள், கோவில் திருவிழாக்கள், ஸ்டுடியோ பிரிண்ட்ஸ் மற்றும் நம்பகமான இ-சேவை உதவி.",
+		heroTitle: "ஒரே நம்பகமான பிராண்டில் 2 தனித்த சேவை பிரிவுகள்",
+		heroSubtitle: "புகைப்பட சேவைகளும் தமிழ்நாடு இ-சேவை சேவைகளும் தனித்த செயல்முறைகளில் வழங்கப்படுகின்றன.",
+		heroTrackPhoto: "புகைப்பட சேவைகள்",
+		heroTrackEsevai: "தமிழ்நாடு இ-சேவை சேவைகள்",
+		heroIconSubtitle: "Photography Wing . e-Sevai Wing",
 		ctaBook: "படப்பிடிப்பை பதிவு செய்யுங்கள்",
 		ctaWhatsapp: "வாட்ஸ்அப் விசாரணை",
 		portfolioTitle: "போர்ட்ஃபோலியோ கேலரி",
@@ -30,7 +34,7 @@ const COPY = {
 		galleryStudio: "ஸ்டுடியோ மற்றும் பிரேம்கள்",
 		services01: "01 | திருமண புகைப்படம் & வீடியோ (Wedding Photography & Video)",
 		services02: "02 | குடும்ப சுப நிகழ்ச்சிகள் & கோவில் திருவிழாக்கள்",
-		services03: "03 | ஸ்டுடியோ & உடனடி புகைப்பட சேவைகள்",
+		services03: "03 | ஸ்டுடியோ, பிரிண்ட் & ஜெராக்ஸ் சேவைகள்",
 		services04: "04 | தமிழ்நாடு இ-சேவை மையம் (Tamil Nadu e-Sevai Services)",
 		disclaimer: "குறிப்பு: அரசு விண்ணப்பங்கள் அனைத்தும் அங்கீகரிக்கப்பட்ட தமிழ்நாடு இ-சேவை போர்டல்கள் மூலம் மட்டுமே செயலாக்கப்படுகின்றன.",
 		quickWhatsapp: "வாட்ஸ்அப் ஆவண பட்டியல்",
@@ -62,16 +66,20 @@ const COPY = {
 	},
 	en: {
 		skipLink: "Skip to content",
+		navPortfolio: "Gallery",
 		nav01: "Weddings",
 		nav02: "Family Events",
-		nav03: "Studio Services",
+		nav03: "Studio/Print/Xerox",
 		nav04: "e-Sevai Centre",
 		navContact: "Contact",
 		clientLogin: "Client Login",
 		menuOpen: "Menu",
 		menuClose: "Close",
-		heroTitle: "From wedding moments to Tamil Nadu e-Sevai support in one trusted center",
-		heroSubtitle: "Wedding stories, family celebrations, temple traditions, studio prints, and reliable e-Sevai assistance.",
+		heroTitle: "Two dedicated service wings under one trusted brand",
+		heroSubtitle: "Photography services and Tamil Nadu e-Sevai services are handled as separate tracks.",
+		heroTrackPhoto: "Photography Services",
+		heroTrackEsevai: "Tamil Nadu e-Sevai Services",
+		heroIconSubtitle: "Photography Wing . e-Sevai Wing",
 		ctaBook: "Book a Shoot",
 		ctaWhatsapp: "WhatsApp Inquiry",
 		portfolioTitle: "Portfolio Gallery",
@@ -87,7 +95,7 @@ const COPY = {
 		galleryStudio: "Studio and Frames",
 		services01: "01 | Wedding Photography & Video",
 		services02: "02 | Family Functions & Temple Festivals",
-		services03: "03 | Studio & Instant Photo Services",
+		services03: "03 | Studio, Print & Xerox Services",
 		services04: "04 | Tamil Nadu e-Sevai Services",
 		disclaimer: "Note: Official government applications are processed only through authorized Tamil Nadu e-Sevai portals.",
 		quickWhatsapp: "WhatsApp Checklist",
@@ -120,6 +128,7 @@ const COPY = {
 
 const textBindings = {
 	"skip-link": "skipLink",
+	"nav-link-portfolio": "navPortfolio",
 	"nav-link-01": "nav01",
 	"nav-link-02": "nav02",
 	"nav-link-03": "nav03",
@@ -128,6 +137,9 @@ const textBindings = {
 	"open-client-login": "clientLogin",
 	"hero-title": "heroTitle",
 	"hero-subtitle": "heroSubtitle",
+	"hero-track-photo": "heroTrackPhoto",
+	"hero-track-esevai": "heroTrackEsevai",
+	"hero-icon-subtitle": "heroIconSubtitle",
 	"cta-book": "ctaBook",
 	"cta-whatsapp": "ctaWhatsapp",
 	"portfolio-title": "portfolioTitle",
@@ -187,19 +199,24 @@ let previousFocus = null;
 let previousModalFocus = null;
 let lightboxIndex = -1;
 
-const REQUIRED_IDS = [
-	...Object.keys(textBindings),
+const BASE_REQUIRED_IDS = [
 	"site-nav",
+	"floating-whatsapp"
+];
+
+const GALLERY_REQUIRED_IDS = [
 	"gallery-grid",
 	"lightbox",
-	"lightbox-image",
+	"lightbox-image"
+];
+
+const AUTH_REQUIRED_IDS = [
 	"client-login-modal",
 	"email-link-form",
 	"phone-otp-form",
 	"send-otp-btn",
 	"verify-otp-btn",
-	"auth-status",
-	"floating-whatsapp"
+	"auth-status"
 ];
 
 function safeLocalStorageGet(key) {
@@ -308,7 +325,15 @@ function updateAriaLabels(copy) {
 }
 
 function runIntegrationChecks() {
-	const missingIds = REQUIRED_IDS.filter((id) => !document.getElementById(id));
+	const requiredIds = [...BASE_REQUIRED_IDS];
+	if (document.getElementById("gallery-grid")) {
+		requiredIds.push(...GALLERY_REQUIRED_IDS);
+	}
+	if (document.getElementById("client-login-modal")) {
+		requiredIds.push(...AUTH_REQUIRED_IDS);
+	}
+
+	const missingIds = requiredIds.filter((id) => !document.getElementById(id));
 	if (missingIds.length > 0) {
 		console.warn("[Phase6] Missing required element IDs:", missingIds);
 	}

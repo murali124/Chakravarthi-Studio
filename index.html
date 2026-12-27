@@ -273,6 +273,8 @@
     }
 
     .btn-explore {
+      position: relative;
+      z-index: 1;
       display: inline-flex;
       align-items: center;
       justify-content: space-between;
@@ -284,10 +286,58 @@
       font-weight: 600;
       color: #ffffff;
       text-decoration: none;
-      transition: background-color 0.2s ease;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-explore::before,
+    .btn-explore::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 999px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .btn-explore::before {
+      animation: explore-ripple 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .btn-explore::after {
+      animation: explore-ripple 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.8s infinite;
+    }
+
+    .btn-explore span:last-child {
+      display: inline-block;
+      animation: arrow-move 0.95s ease-in-out infinite;
+    }
+
+    .btn-explore:hover span:last-child {
+      animation: arrow-move 0.55s ease-in-out infinite;
+    }
+
+    @keyframes arrow-move {
+      0%, 100% {
+        transform: translateX(0);
+      }
+      50% {
+        transform: translateX(6px);
+      }
+    }
+
+    @keyframes explore-ripple {
+      0% {
+        box-shadow: 0 0 0 0 var(--ripple-color);
+        opacity: 0.85;
+      }
+      100% {
+        box-shadow: 0 0 0 12px var(--ripple-color);
+        opacity: 0;
+      }
     }
 
     .btn-teal {
+      --ripple-color: rgba(17, 94, 84, 0.45);
       background-color: var(--teal);
     }
 
@@ -296,6 +346,7 @@
     }
 
     .btn-rust {
+      --ripple-color: rgba(180, 83, 25, 0.45);
       background-color: var(--rust);
     }
 
@@ -509,23 +560,7 @@
           <span aria-hidden="true">&rarr;</span>
         </a>
       </section>
-    </div>
-
-    <!-- Trust & Convenience Highlights -->
-    <!-- <section class="features-strip" aria-label="Store Highlights">
-      <div class="feature-item">
-        <h3>Send Files Before You Visit</h3>
-        <p>Share PDFs or photos on WhatsApp and pick up ready prints without waiting in line.</p>
-      </div>
-      <div class="feature-item">
-        <h3>Document Checklist Guidance</h3>
-        <p>Avoid application rejections with pre-submission verification for all e-Sevai certificates.</p>
-      </div>
-      <div class="feature-item">
-        <h3>Easy Bus Stand Access</h3>
-        <p>Conveniently located at No. 12, Main Road with quick walk-in service all week.</p>
-      </div>
-    </section> -->
+    </div>    
   </main>
 
   <!-- Footer -->

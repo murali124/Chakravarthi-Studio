@@ -1,50 +1,281 @@
 <!DOCTYPE html>
-<html lang="ta">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>சக்கரவர்த்தி ஸ்டுடியோ | Service Selection</title>
-  <meta name="description" content="Choose your service wing: Studio, Print & Xerox Services or Tamil Nadu e-Sevai Services.">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://yourstudio.in/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chakravarthy Studio | Studio, Print & e-Sevai Services</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-left: #e9efe9;
+      --bg-center: #f6f6f2;
+      --bg-right: #f3ece1;
+      --card-bg: #ffffff;
+      --text-primary: #1a1d1a;
+      --text-secondary: #525852;
+      --teal-btn: #115e54;
+      --teal-btn-hover: #0d4b43;
+      --rust-btn: #b45319;
+      --rust-btn-hover: #964413;
+      --border-subtle: rgba(26, 29, 26, 0.08);
+    }
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Select Service Wing">
-  <meta property="og:description" content="Select Studio, Print & Xerox Services or Tamil Nadu e-Sevai Services.">
-  <meta property="og:url" content="https://yourstudio.in/">
-  <meta property="og:image" content="https://yourstudio.in/assets/og-cover.webp">
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="சக்கரவர்த்தி ஸ்டுடியோ | Select Service Wing">
-  <meta name="twitter:description" content="Choose the right service wing and continue to the dedicated landing page.">
-  <meta name="twitter:image" content="https://yourstudio.in/assets/og-cover.webp">
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', sans-serif;
+      color: var(--text-primary);
+      background: linear-gradient(115deg, var(--bg-left) 0%, var(--bg-center) 50%, var(--bg-right) 100%);
+      -webkit-font-smoothing: antialiased;
+    }
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+    /* Header Section */
+    header {
+      width: 100%;
+      padding: 28px 24px 16px;
+      text-align: center;
+    }
+
+    .brand-container {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      object-fit: cover;
+      box-shadow: 0 4px 14px rgba(17, 94, 84, 0.15);
+    }
+
+    .brand-text {
+      text-align: left;
+    }
+
+    .brand-name-ta {
+      font-family: 'Noto Sans Tamil', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--teal-btn);
+      line-height: 1.3;
+    }
+
+    .brand-name-en {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    /* Main Cards Section */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 24px;
+    }
+
+    .cards-grid {
+      width: 100%;
+      max-width: 980px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 36px 34px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.07);
+    }
+
+    .service-card h2 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .service-card p {
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+    }
+
+    .btn-explore {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      width: fit-content;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-teal {
+      background-color: var(--teal-btn);
+    }
+
+    .btn-teal:hover {
+      background-color: var(--teal-btn-hover);
+    }
+
+    .btn-rust {
+      background-color: var(--rust-btn);
+    }
+
+    .btn-rust:hover {
+      background-color: var(--rust-btn-hover);
+    }
+
+    /* Footer Section */
+    footer {
+      width: 100%;
+      padding: 24px 24px 32px;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(6px);
+    }
+
+    .footer-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-address strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-contact a {
+      color: var(--teal-btn);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Mobile Layout */
+    @media (max-width: 768px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        padding: 28px 24px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-contact {
+        justify-content: center;
+      }
+    }
+  </style>
 </head>
-<body class="selector-page">
-  <main class="selector-shell" id="main-content">
-    <section class="selector-grid" aria-label="Service wing selection">
-      <a class="selector-card selector-card-studio" href="./studio.html" aria-label="Go to Studio, Print and Xerox Services page">
-        <h1>Studio, Print &amp; Xerox Services</h1>
-        <p>Photography, events, studio prints, framing, and document print/xerox support.</p>
-        <div class="selector-card-action" aria-hidden="true">
-          <span class="selector-card-cta">Click to Explore</span>
-          <span class="selector-card-arrow">→</span>
-        </div>
-      </a>
+<body>
 
-      <a class="selector-card selector-card-esevai" href="./esevai.html" aria-label="Go to Tamil Nadu e-Sevai Services page">
-        <h1>Tamil Nadu e-Sevai Services</h1>
-        <p>Government application support, document workflow guidance, and e-Sevai service assistance.</p>
-        <div class="selector-card-action" aria-hidden="true">
-          <span class="selector-card-cta">Click to Explore</span>
-          <span class="selector-card-arrow">→</span>
+  <!-- Top Logo & Brand Name -->
+  <header>
+    <a href="#" class="brand-container">
+      <img src="assets/chakravarthy-studio-logo.webp" alt="Chakravarthy Studio Logo" class="brand-logo" width="1058" height="1058" />
+      <div class="brand-text">
+        <div class="brand-name-ta">சக்கரவர்த்தி ஸ்டுடியோ</div>
+        <div class="brand-name-en">Chakravarthy Studio</div>
+      </div>
+    </a>
+  </header>
+
+  <!-- Center Service Cards -->
+  <main>
+    <div class="cards-grid">
+      <section class="service-card">
+        <div>
+          <h2>Studio, Print &amp; Xerox Services</h2>
+          <p>Photography, events, studio prints, framing, and document print/xerox support.</p>
         </div>
-      </a>
-    </section>
+        <a href="#studio-services" class="btn-explore btn-teal">
+          <span>Click to Explore</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </section>
+
+      <section class="service-card">
+        <div>
+          <h2>Tamil Nadu e-Sevai Services</h2>
+          <p>Government application support, document workflow guidance, and e-Sevai service assistance.</p>
+        </div>
+        <a href="#esevai-services" class="btn-explore btn-rust">
+          <span>Click to Explore</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </section>
+    </div>
   </main>
+
+  <!-- Bottom Address & Contact Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-address">
+        <strong>Chakravarthy Studio</strong> &bull; No. 12, Main Road, Near Bus Stand, Tamil Nadu &ndash; 600001
+      </div>
+      <div class="footer-contact">
+        <span>Hours: Mon&ndash;Sat, 9:00 AM &ndash; 8:30 PM</span>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>

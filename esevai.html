@@ -22,12 +22,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./css/styles.css">
 
   <script type="application/ld+json" id="structured-data">{}</script>
 
   <script type="module">
-    import { SITE_CONFIG } from "./site-config.js";
+    import { SITE_CONFIG } from "./config/site-config.js";
 
     const fullSiteUrl = SITE_CONFIG.siteUrl.endsWith("/")
       ? SITE_CONFIG.siteUrl
@@ -88,56 +88,32 @@
     }
   </script>
 </head>
-<body>
+<body class="esevai-page">
   <a id="skip-link" class="skip-link" href="#main-content">Skip to content</a>
 
   <header id="top" class="site-header">
-    <div class="container header-row">
-      <a class="brand" href="./" data-bind="site-url" aria-label="Chakravarthi Studio Home">
-        <span class="brand-mark" aria-hidden="true">CS</span>
-        <span class="brand-text">சக்கரவர்த்தி ஸ்டுடியோ</span>
+    <div class="container header-inner">
+      <span class="status-badge">
+        <span class="status-dot"></span>
+        Mon–Sat • 9:00 AM – 8:30 PM
+      </span>
+
+      <a href="./index.html" class="brand-container" aria-label="Chakravarthi Studio Home">
+        <img src="assets/chakravarthy-studio-logo.webp" alt="Chakravarthy Studio Logo" class="brand-logo" width="1058" height="1058" />
+        <div>
+          <div class="brand-name-ta">சக்கரவர்த்தி ஸ்டுடியோ</div>
+          <div class="brand-name-en">Chakravarthy Studio</div>
+        </div>
       </a>
 
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a id="nav-link-04" href="#services-04">இ-சேவை மையம்</a>
-        <a id="nav-link-03" href="./studio.html">ஸ்டுடியோ/பிரிண்ட்/ஜெராக்ஸ்</a>
-        <a id="nav-link-portfolio" href="./gallery.html">Gallery</a>
-        <a id="nav-link-contact" href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-toggle" role="group" aria-label="Language toggle">
-          <button type="button" class="lang-btn is-active" data-lang="ta">தமிழ்</button>
-          <button type="button" class="lang-btn" data-lang="en">English</button>
-        </div>
-      </div>
+      <div class="header-spacer" aria-hidden="true"></div>
     </div>
   </header>
 
   <main id="main-content">
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1>தமிழ்நாடு இ-சேவை சேவைகள்</h1>
-          <p>அரசு போர்டல்கள் வழியாக விண்ணப்பங்கள், ஆவண பட்டியல் உதவி, மற்றும் சரியான ஆன்லைன் செயல்முறை வழிகாட்டுதலுக்கான தனித்த சேவை பிரிவு.</p>
-          <div class="hero-cta-row">
-            <a class="btn btn-primary" data-bind="whatsapp-link" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">வாட்ஸ்அப் ஆவண பட்டியல்</a>
-            <a class="btn btn-outline" data-bind="phone-link" href="tel:+919999999999">ஆவண பட்டியலுக்கு அழைக்கவும்</a>
-          </div>
-        </div>
-        <figure class="hero-media">
-          <div class="hero-icon-panel" role="img" aria-label="Tamil Nadu e-Sevai service wing">
-            <span class="hero-icon" aria-hidden="true">eS</span>
-            <p class="hero-icon-title">e-Sevai Wing</p>
-            <p class="hero-icon-subtitle">Government Portal Assistance</p>
-          </div>
-        </figure>
-      </div>
-    </section>
-
-    <section id="services-04" class="service-section service-esevai">
+    <section id="services-04" class="service-section service-esevai service-section-highlight">
       <div class="container">
-        <h2 id="services-04-title">04 | தமிழ்நாடு இ-சேவை மையம் (Tamil Nadu e-Sevai Services)</h2>
+        <h2 id="services-04-title">தமிழ்நாடு இ-சேவை மையம் (Tamil Nadu e-Sevai Services)</h2>
         <ul>
           <li><strong>ஓய்வூதியம் &amp; அரசு நலத்திட்டங்கள்:</strong> முதியோர் ஓய்வூதியம், விதவை ஓய்வூதியம், கலைஞர் மகளிர் உரிமைத் தொகை, திருமண உதவித்திட்டம்</li>
           <li><strong>பான் கார்டு சேவைகள்:</strong> புதிய பான், மைனர் பான், திருத்தம், நிறுவனங்கள் மற்றும் டிரஸ்ட் பான் கார்டு</li>
@@ -197,6 +173,6 @@
       yearNode.textContent = new Date().getFullYear();
     }
   </script>
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>

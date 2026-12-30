@@ -32,7 +32,7 @@ const COPY = {
 		galleryFamily: "குடும்ப நிகழ்ச்சிகள்",
 		galleryTemple: "கோவில் திருவிழா",
 		galleryStudio: "ஸ்டுடியோ மற்றும் பிரேம்கள்",
-		services01: "01 | திருமண புகைப்படம் & வீடியோ (Wedding Photography & Video)",
+		services01: "01 | திருமண புகைப்படம் & வீடியோ",
 		services02: "02 | குடும்ப சுப நிகழ்ச்சிகள் & கோவில் திருவிழாக்கள்",
 		services03: "03 | ஸ்டுடியோ, பிரிண்ட் & ஜெராக்ஸ் சேவைகள்",
 		services04: "04 | தமிழ்நாடு இ-சேவை மையம் (Tamil Nadu e-Sevai Services)",

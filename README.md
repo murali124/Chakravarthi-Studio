@@ -13,7 +13,7 @@ Phase 0 is completed and locked.
 
 ## Single Source Configuration
 
-Update reusable values only in `site-config.js`.
+Update reusable values only in `config/site-config.js`.
 
 This file is the source of truth for:
 
@@ -27,7 +27,7 @@ Phase 1 implementation should import these values instead of hardcoding repeated
 
 ## Phase 0 Artifacts
 
-- `site-config.js`: reusable configuration values
+- `config/site-config.js`: reusable configuration values
 - `phase0-decisions.json`: locked approval snapshot for Phase 0
 
 ## Phase 6 and 7 Artifacts

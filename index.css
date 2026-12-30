@@ -1,4 +1,8 @@
 :root {
+  --bg: #f7f4ed;
+  --surface: #fffdf8;
+  --surface-soft: #f0eadc;
+  --line: #ded4c3;
   --bg-left: #e9efe9;
   --bg-center: #f7f7f3;
   --bg-right: #f3ece1;
@@ -29,7 +33,10 @@ body {
   flex-direction: column;
   font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', sans-serif;
   color: var(--text-primary);
-  background: linear-gradient(125deg, var(--bg-left) 0%, var(--bg-center) 48%, var(--bg-right) 100%);
+  background:
+    radial-gradient(circle at 8% 10%, rgba(10, 107, 99, 0.11) 0%, transparent 28%),
+    radial-gradient(circle at 92% 4%, rgba(194, 106, 45, 0.1) 0%, transparent 22%),
+    linear-gradient(180deg, #f8f2e7 0%, var(--bg) 100%);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -58,13 +65,13 @@ header {
 .brand-container {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
   grid-area: brand;
   justify-self: center;
   min-width: 0;
   text-decoration: none;
   color: inherit;
-  padding: 4px 10px;
+  padding: 6px 14px;
   border-radius: 14px;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(247, 241, 229, 0.88) 100%);
   border: 1px solid rgba(198, 169, 113, 0.32);
@@ -72,8 +79,8 @@ header {
 }
 
 .brand-logo {
-  width: 64px;
-  height: 64px;
+  width: 66px;
+  height: 66px;
   flex-shrink: 0;
   border-radius: 14px;
   object-fit: cover;
@@ -83,10 +90,12 @@ header {
 }
 
 .brand-name-ta {
+  display: block;
+  padding-top: 2px;
   font-family: 'Noto Sans Tamil', sans-serif;
-  font-size: clamp(1.12rem, 2vw, 1.52rem);
+  font-size: clamp(1.16rem, 2.1vw, 1.58rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: 0.01em;
   color: #8f6a2a;
   background: linear-gradient(110deg, #a27a36 0%, #e6ca8b 45%, #7a5a23 100%);
@@ -97,9 +106,9 @@ header {
 }
 
 .brand-name-en {
-  font-size: 0.82rem;
+  font-size: 0.88rem;
   font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #6a5634;
   font-family: "Times New Roman", Georgia, serif;
@@ -203,14 +212,15 @@ main {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 28px;
+  margin-top: 6px;
 }
 
 .service-card {
-  background: var(--card-bg);
+  background: rgba(255, 255, 255, 0.86);
   border-radius: 20px;
   padding: clamp(18px, 2.5vh, 28px);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 28px rgba(37, 29, 19, 0.1);
+  border: 1px solid var(--line);
   border-top: 5px solid var(--teal);
   display: flex;
   flex-direction: column;
@@ -224,7 +234,7 @@ main {
 
 .service-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 16px 30px rgba(37, 29, 19, 0.17);
 }
 
 .card-header {
@@ -279,7 +289,8 @@ main {
   font-weight: 500;
   padding: 6px 12px;
   border-radius: 8px;
-  background: #f4f6f4;
+  background: #f3f0e9;
+  border: 1px solid #e8dfd2;
   color: var(--text-primary);
 }
 
@@ -393,8 +404,8 @@ main {
 footer {
   width: 100%;
   padding: 14px 24px;
-  border-top: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.65);
+  border-top: 1px solid var(--line);
+  background: rgba(255, 253, 248, 0.9);
 }
 
 .footer-inner {
@@ -443,18 +454,16 @@ footer {
   .header-inner {
     padding: 10px 16px;
     grid-template-columns: 1fr;
-    grid-template-areas:
-      "brand"
-      "status";
+    grid-template-areas: "brand";
     justify-items: center;
-    gap: 8px;
+    gap: 6px;
   }
 
   .brand-container { gap: 10px; }
-  .brand-container { padding: 3px 8px; }
-  .brand-logo { width: 48px; height: 48px; }
-  .brand-name-ta { font-size: 1rem; }
-  .brand-name-en { font-size: 0.72rem; }
+  .brand-container { padding: 4px 10px; }
+  .brand-logo { width: 50px; height: 50px; }
+  .brand-name-ta { font-size: 1.04rem; }
+  .brand-name-en { font-size: 0.74rem; }
 
   .status-badge {
     justify-self: center;
